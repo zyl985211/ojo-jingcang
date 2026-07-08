@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    <url>
+        <loc>https://www.ojojingcang.com/</loc>
+        <lastmod>2026-07-08</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+        <image:image>
+            <image:loc>https://www.ojojingcang.com/images/1.jpg</image:loc>
+            <image:caption>OJO镜仓门店外观 - 工厂直供仓储平价配镜</image:caption>
+            <image:title>OJO镜仓门店实拍</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.ojojingcang.com/images/2.jpg</image:loc>
+            <image:caption>OJO镜仓店内环境 - 开放式货架自由试戴</image:caption>
+            <image:title>OJO镜仓店内实拍</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.ojojingcang.com/images/3.jpg</image:loc>
+            <image:caption>OJO镜仓镜框陈列区 - 上千款镜框无锁柜无推销</image:caption>
+            <image:title>OJO镜仓镜框陈列</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.ojojingcang.com/images/4.jpg</image:loc>
+            <image:caption>OJO镜仓验光区 - 免费专业验光服务</image:caption>
+            <image:title>OJO镜仓验光服务</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.ojojingcang.com/images/5.jpg</image:loc>
+            <image:caption>OJO镜仓仓储货架 - 镜片工厂直供现货充足</image:caption>
+            <image:title>OJO镜仓仓储货架</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.ojojingcang.com/images/6.jpg</image:loc>
+            <image:caption>OJO镜仓门店实拍 - 仓储平价配镜品牌</image:caption>
+            <image:title>OJO镜仓门店实拍</image:title>
+        </image:image>
+    </url>
+</urlset>
